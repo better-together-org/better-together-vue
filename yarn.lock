@@ -993,10 +993,10 @@
   resolved "https://registry.yarnpkg.com/@electric-sql/pglite/-/pglite-0.3.16.tgz#a89c432a6bc35359617922dc9b24589af4a63812"
   integrity sha512-mZkZfOd9OqTMHsK+1cje8OSzfAQcpD7JmILXTl5ahdempjUDdmg4euf1biDex5/LfQIDJ3gvCu6qDgdnDxfJmA==
 
-"@electric-sql/pglite@^0.5.1":
-  version "0.5.17"
-  resolved "https://registry.yarnpkg.com/@electric-sql/pglite/-/pglite-0.5.17.tgz#110f40847023d9cc714c9c03884eb3297fb06614"
-  integrity sha512-8SvKjiUjaU+0O0dbxjOfN+jXz14TEqDWbwDkYOW1aQ11y/ph2JvFVI27ABBo5nfw+ZfSqy4hKCNlbnbB1TDE+g==
+"@electric-sql/pglite@^0.6.0":
+  version "0.6.0"
+  resolved "https://registry.yarnpkg.com/@electric-sql/pglite/-/pglite-0.6.0.tgz#0014372188ed1fd654001214039fb10935239066"
+  integrity sha512-g3tAPFjRLEdN1g5FvawTl4ETo9LtmVwBRUJYnH6Erl6mhlKFRGB2mYhPABffIuXMYxki64mX0Al8U4UFUhuYDQ==
 
 "@esbuild/aix-ppc64@0.25.12":
   version "0.25.12"
